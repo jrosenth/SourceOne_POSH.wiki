@@ -2,8 +2,19 @@
 
 The SourceOne PowerShell module provides a means of scripting and automating SourceOne configuration and management functions without using the SourceOne console application.  Until now the EMC SourceOne console (MMC) has been the only way of configuring and managing a SourceOne installation.
 
-This PowerShell module provides wrappers around many of the same .NET and COM objects used by the SourceOne MMC.
+This PowerShell module provides wrappers around many of the same .NET and COM objects used by the EMC SourceOne MMC.
 
+Why have a SourceOne Powershell module ?
+========================================
+EMC SourceOne lacks an open and well documented management API.  Most modern enterprise software today provides some means of managing it through a well documented, usually RESTful, API.
+
+Microsoft Windows PowerShell has become the "de facto" standard for automating and integrating the administration of Windows based software components in Windows environments.  SourceOne being a primarily Windows based application, publishes and uses COM and .NET objects and interfaces for its management.  Accessing .NET objects and interfaces from PowerShell is relatively easy and therefore using PowerShell to automate SourceOne administration is a natural progression.
+
+The genesis of the "SourceOne PowerShell" was to pull together scripts and common functions that had been "figured out" over a period of time, into a single package, a PowerShell module or modules.  
+
+This module should become a vehicle for creating and distributing building blocks of reusable and common functions.   Further it can become a platform for automating common administrative functions which until now were only accessible through the SourceOne administration console (MMC).
+
+  
 
 Naming Conventions
 ============================================
