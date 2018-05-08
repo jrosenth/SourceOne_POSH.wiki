@@ -4,6 +4,13 @@ The SourceOne PowerShell module provides a means of scripting and automating Sou
 
 This PowerShell module provides wrappers around many of the same .NET and COM objects used by the SourceOne MMC.
 
+
+Naming Conventions
+============================================
+ * "Show-" commands produce nicely formatted data which can be redirected to a file.  These can be thought of as reporting commands.  The output from "Show-" command cannot easily be used for further processing or analysis.
+ * "Get-" commands produce or return PowerShell objects, arrays of objects, or lists of objects.  The returned objects(s) from any "Get-" command can be further processed or manipulated using other PowerShell language constructs and pipelining.
+
+
 Available Commands
 ========================================
 One of the foundation concepts in Windows PowerShell is that you should only need to learn a single set of skills and behaviors for any given task; if you've already learned to use the Get-Help command to obtain instructions for a native cmdlet, you can use Get-Help to obtain instructions for SourceOne cmdlets.
